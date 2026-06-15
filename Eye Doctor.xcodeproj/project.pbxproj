@@ -6,20 +6,51 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7D4C24A42EACED9800D53D6D /* BreakTimeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4C249F2EACED9800D53D6D /* BreakTimeModel.swift */; };
+		7D4C24A62EACED9800D53D6D /* Eye_DoctorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4C24A22EACED9800D53D6D /* Eye_DoctorApp.swift */; };
+		7D4C24A72EACED9800D53D6D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7D4C249E2EACED9800D53D6D /* Assets.xcassets */; };
+		7D4C24B92EACEF5D00D53D6D /* LaunchAtLoginToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4C24B82EACEF5D00D53D6D /* LaunchAtLoginToggle.swift */; };
+		7D4C24CA2EACEFD800D53D6D /* Eye Doctor Launcher.app in CopyFiles */ = {isa = PBXBuildFile; fileRef = 7D4C24BE2EACEFD000D53D6D /* Eye Doctor Launcher.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7D4C24D12EACEFDC00D53D6D /* Eye_Doctor_LauncherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4C24CE2EACEFDC00D53D6D /* Eye_Doctor_LauncherApp.swift */; };
+		7D4C24D22EACEFDC00D53D6D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7D4C24CB2EACEFDC00D53D6D /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7D4C24B62EACEEFE00D53D6D /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LoginItems;
+			dstSubfolderSpec = 1;
+			files = (
+				7D4C24CA2EACEFD800D53D6D /* Eye Doctor Launcher.app in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		7D4C248D2EACEBAE00D53D6D /* Eye Doctor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Eye Doctor.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D4C249E2EACED9800D53D6D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7D4C249F2EACED9800D53D6D /* BreakTimeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreakTimeModel.swift; sourceTree = "<group>"; };
+		7D4C24A12EACED9800D53D6D /* Eye_Doctor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Eye_Doctor.entitlements; sourceTree = "<group>"; };
+		7D4C24A22EACED9800D53D6D /* Eye_DoctorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Eye_DoctorApp.swift; sourceTree = "<group>"; };
+		7D4C24B82EACEF5D00D53D6D /* LaunchAtLoginToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginToggle.swift; sourceTree = "<group>"; };
+		7D4C24BE2EACEFD000D53D6D /* Eye Doctor Launcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Eye Doctor Launcher.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D4C24CB2EACEFDC00D53D6D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7D4C24CD2EACEFDC00D53D6D /* Eye_Doctor_Launcher.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Eye_Doctor_Launcher.entitlements; sourceTree = "<group>"; };
+		7D4C24CE2EACEFDC00D53D6D /* Eye_Doctor_LauncherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Eye_Doctor_LauncherApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		7D4C248F2EACEBAE00D53D6D /* Eye Doctor */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Eye Doctor";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		7D4C248A2EACEBAE00D53D6D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D4C24BB2EACEFD000D53D6D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -32,7 +63,8 @@
 		7D4C24842EACEBAE00D53D6D = {
 			isa = PBXGroup;
 			children = (
-				7D4C248F2EACEBAE00D53D6D /* Eye Doctor */,
+				7D4C24A32EACED9800D53D6D /* Eye Doctor */,
+				7D4C24CF2EACEFDC00D53D6D /* Eye Doctor Launcher */,
 				7D4C248E2EACEBAE00D53D6D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +73,31 @@
 			isa = PBXGroup;
 			children = (
 				7D4C248D2EACEBAE00D53D6D /* Eye Doctor.app */,
+				7D4C24BE2EACEFD000D53D6D /* Eye Doctor Launcher.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		7D4C24A32EACED9800D53D6D /* Eye Doctor */ = {
+			isa = PBXGroup;
+			children = (
+				7D4C249E2EACED9800D53D6D /* Assets.xcassets */,
+				7D4C24A22EACED9800D53D6D /* Eye_DoctorApp.swift */,
+				7D4C249F2EACED9800D53D6D /* BreakTimeModel.swift */,
+				7D4C24B82EACEF5D00D53D6D /* LaunchAtLoginToggle.swift */,
+				7D4C24A12EACED9800D53D6D /* Eye_Doctor.entitlements */,
+			);
+			path = "Eye Doctor";
+			sourceTree = "<group>";
+		};
+		7D4C24CF2EACEFDC00D53D6D /* Eye Doctor Launcher */ = {
+			isa = PBXGroup;
+			children = (
+				7D4C24CB2EACEFDC00D53D6D /* Assets.xcassets */,
+				7D4C24CD2EACEFDC00D53D6D /* Eye_Doctor_Launcher.entitlements */,
+				7D4C24CE2EACEFDC00D53D6D /* Eye_Doctor_LauncherApp.swift */,
+			);
+			path = "Eye Doctor Launcher";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,19 +110,36 @@
 				7D4C24892EACEBAE00D53D6D /* Sources */,
 				7D4C248A2EACEBAE00D53D6D /* Frameworks */,
 				7D4C248B2EACEBAE00D53D6D /* Resources */,
+				7D4C24B62EACEEFE00D53D6D /* CopyFiles */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				7D4C248F2EACEBAE00D53D6D /* Eye Doctor */,
 			);
 			name = "Eye Doctor";
 			packageProductDependencies = (
 			);
 			productName = "Eye Doctor";
 			productReference = 7D4C248D2EACEBAE00D53D6D /* Eye Doctor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7D4C24BD2EACEFD000D53D6D /* Eye Doctor Launcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D4C24C72EACEFD100D53D6D /* Build configuration list for PBXNativeTarget "Eye Doctor Launcher" */;
+			buildPhases = (
+				7D4C24BA2EACEFD000D53D6D /* Sources */,
+				7D4C24BB2EACEFD000D53D6D /* Frameworks */,
+				7D4C24BC2EACEFD000D53D6D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Eye Doctor Launcher";
+			packageProductDependencies = (
+			);
+			productName = "Eye Doctor Launcher";
+			productReference = 7D4C24BE2EACEFD000D53D6D /* Eye Doctor Launcher.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -81,6 +153,9 @@
 				LastUpgradeCheck = 1640;
 				TargetAttributes = {
 					7D4C248C2EACEBAE00D53D6D = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					7D4C24BD2EACEFD000D53D6D = {
 						CreatedOnToolsVersion = 16.4;
 					};
 				};
@@ -100,6 +175,7 @@
 			projectRoot = "";
 			targets = (
 				7D4C248C2EACEBAE00D53D6D /* Eye Doctor */,
+				7D4C24BD2EACEFD000D53D6D /* Eye Doctor Launcher */,
 			);
 		};
 /* End PBXProject section */
@@ -109,6 +185,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7D4C24A72EACED9800D53D6D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D4C24BC2EACEFD000D53D6D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D4C24D22EACEFDC00D53D6D /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +204,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7D4C24A42EACED9800D53D6D /* BreakTimeModel.swift in Sources */,
+				7D4C24A62EACED9800D53D6D /* Eye_DoctorApp.swift in Sources */,
+				7D4C24B92EACEF5D00D53D6D /* LaunchAtLoginToggle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D4C24BA2EACEFD000D53D6D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D4C24D12EACEFDC00D53D6D /* Eye_Doctor_LauncherApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,6 +354,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -285,6 +382,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -292,6 +390,60 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.tomark.Eye-Doctor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7D4C24C82EACEFD100D53D6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Eye Doctor Launcher/Eye_Doctor_Launcher.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tomark.Eye-Doctor-Launcher";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D4C24C92EACEFD100D53D6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Eye Doctor Launcher/Eye_Doctor_Launcher.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 839QV4DU65;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tomark.Eye-Doctor-Launcher";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -316,6 +468,15 @@
 			buildConfigurations = (
 				7D4C249A2EACEBAF00D53D6D /* Debug */,
 				7D4C249B2EACEBAF00D53D6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D4C24C72EACEFD100D53D6D /* Build configuration list for PBXNativeTarget "Eye Doctor Launcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D4C24C82EACEFD100D53D6D /* Debug */,
+				7D4C24C92EACEFD100D53D6D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
